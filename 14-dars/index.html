@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+<ul class="bg">
+  <li class="olma"><li>
+  <li class="">tarvuz</li>
+  <li class="">nok</li>
+  <li class="">qovun</li>
+  <li class="">behi<li>
+  <li class="">bodiring</li>
+  <li class="">olcha</li>
+  <li class="">pamidor</li>
+  <li class="">anor</li>
+  <li class="">kartoshka</li>
+  <li class="">do'lana</li>
+  <li class="">no'xot</li>
+  <li class="">shaftoli</li>
+  <li class="">sabzi</li>
+  <li class="">zaldori</li>
+  <li class="">rediska</li>
+  <li class="">xurmo  </li>
+</ul>
+<br>
+<br>
+<ul class="box">
+  <li class="">shaftoli</li>
+  <li class="">sabzi</li>
+  <li class="">zaldori</li>
+  <li class="">rediska</li>
+  <li class="">xurmo  </li>
+</ul> 
+<br>
+<br>
+<ul class="w">
+  <li class="">shaftoli</li>
+  <li class="">sabzi</li>
+  <li class="">zaldori</li>
+  <li class="">rediska</li>
+  <li class="">xurmo  </li>
+</ul> 
+<!-- chatgpt
+    <h2>Mening ro‘yxatim</h2>
+
+    <ul class="custom-list">
+        <li>HTML asoslari</li>
+        <li>CSS dizayn</li>
+        <li>JavaScript kirish</li>
+        <li>Amaliy mashqlar</li>
+    </ul> -->
+
+
+    <ul class="a">
+        <li>HTML asoslari</li>
+        <li>CSS dizayn</li>
+        <li>JavaScript kirish</li>
+        <li>Amaliy mashqlar</li>
+    </ul>
+<!--     
+        /* 1-mashq: ro‘yxat ichidagi juft elementlarga border */
+        ul li:nth-child(even) {
+          border: 1px solid black;
+        }
+    
+        /* 2-mashq: konteyner ichidagi toq elementlar ko‘k rangda */
+        .container > *:nth-child(odd) {
+          color: blue;
+        }
+    
+        /* 3-mashq: bir xil turdagi elementlardan faqat 3-chisi */
+        p:nth-of-type(3) {
+          background-color: yellow;
+        }
+    
+        /* 4-mashq: har 3-chi element qalin shrift */
+        .item:nth-child(3n) {
+          font-weight: bold;
+        }
+    
+        /* 5-mashq: 1-chidan boshlab har 2-chi elementga border-radius */
+        .element:nth-child(2n+1) {
+          border-radius: 10px;
+          border: 1px solid #999;
+        }
+    
+        /* 6-mashq: ro‘yxat ichidagi oxirgi element underline */
+        ul li:last-child {
+          text-decoration: underline;
+        } -->
+
+<!-- 
+/* 
+
+1-mashq
+
+Ro‘yxat ichidagi faqat juft (even) elementlarga border bering.
+
+ 2-mashq
+
+Bir konteyner ichidagi toq (odd) elementlarning matn r.
+angini ko‘k qiling
+ 3-mashq
+
+Bir xil turdagi elementlar orasidan faqat 3-chi elementga orqa fon rang bering.
+
+ 4-mashq
+
+Elementlar ketma-ketligida har 3-chi elementni qalin shrift (font-weight) bilan ajrating.
+
+ 5-mashq
+
+Elementlardan 1-chi elementdan boshlab har 2-chi elementga border-radius qo‘shing.
+
+ 6-mashq
+
+Ro‘yxat ichidagi oxirgi elementni text-decoration: underline qiling.
+
+ 7-mashq
+
+Kartochkalar ichida:
+
+toq tartibdagi kartochkalarga kulrang fon bering
+
+juft tartibdagi kartochkalar matnini yashil rang qiling
+
+ 8-mashq
+
+Bir konteyner ichidagi elementlardan faqat 4-chi elementga box-shadow qo‘shing.
+
+ 9-mashq
+
+Bir xil turdagi elementlar ichida har 5-chi elementga padding bering.
+
+ 10-mashq (murakkab)
+
+Bir konteyner ichida:
+
+3-chi elementdan boshlab har 2-chi elementning fon rangini o‘zgartiring
+
+qolgan elementlar o‘z holshunaqa bulsa kk
+icha qolsin
+
+*/
+
+
+p{
+  text-align: right;
+  align-items: center;
+} -->
+
+<!-- 
+/* 
+nth-child — bu CSS selektori, u yordamida bir xil elementlarning nechanchi 
+tartibda turganlarini tanlab style berish mumkin.
+
+
+1. nth-child(n)
+
+Nechanchi elementni tanlash.
+
+li:nth-child(3) {
+  color: red;
+}
+
+
+ 3-li elementni qizil qiladi.
+
+2. nth-child(odd)
+
+Toq elementlarga style beradi: 1, 3, 5
+
+li:nth-child(odd) {
+  background: #eee;
+}
+
+3. nth-child(even)
+
+Juft elementlarga style beradi: 2, 4, 6
+
+li:nth-child(even) {
+  background: #ddd;
+}
+
+4. nth-child(2n)
+
+Har 2-elementni tanlaydi
+
+li:nth-child(2n) {
+  color: blue;
+}
+
+5. nth-child(2n+1)
+
+Har toq element.
+
+li:nth-child(2n + 1) {
+  color: green;
+}
+
+6. nth-child(n+3)
+
+3-elementdan boshlab hammasi.
+
+li:nth-child(n + 3) {
+  font-size: 20px;
+}
+
+7. nth-child(-n+3)
+
+Faqat 1, 2, 3-elementlar.
+
+li:nth-child(-n + 3) {
+  background: yellow;
+}
+
+8. nth-child(3n)
+
+3, 6, 9 toq elementlar.
+
+li:nth-child(3n) {
+  color: purple;
+}
+*/
+
+
+
+li:nth-child(n + 20) {
+  color: red;
+}      -->
+</body>
+</html>

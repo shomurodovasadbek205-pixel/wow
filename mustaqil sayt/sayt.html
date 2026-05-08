@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="sayt.css" />
+  </head>
+  <body>
+    <form action="/idex.html" method="get" class="bg">
+      <div class="container">
+        <ul>
+          <li>ishga kirish so'rovnomasi</li>
+        </ul>
+        <h1>Registration form</h1>
+        <label for="isim">isim</label>
+        <input type="text" name="isim" id="isim" /><br /><br />
+        <label for="familya">familya</label>
+        <input type="text" name="familya" id="familya" /><br /><br />
+        <label for="password">password</label>
+        <input type="password" name="password" id="password" /><br /><br />
+        <label for="number">telifon raqam</label>
+        <input type="number" name="number" id="number" /><br /><br />
+        <label for="Email">Email</label>
+        <input type="email" name="email" id="email" /><br /><br />
+        <label for="sana">Tug'ulgan kun sanasi</label>
+        <input type="date" name="date" id="date" /><br /><br />
+        <label for="student">talaba</label>
+        <input type="checkbox" name="student" id="student" /><br /><br />
+        <hr />
+      </div>
+      
+      <div class="sas__container">
+        <label for="erkak">erkak</label>
+        <input type="radio" name="gender" value="male" />
+        <label for="ayol">ayol</label>
+        <input type="radio" name="gender" value="female" /><br /><br />
+        <label for="passport">passport</label>
+        <input type="file" name="passport" id="passport" /><br /><br />
+        <hr />
+        <label for="tajriba">Tajribangiz (yili)</label>
+      </div>
+
+
+      <div class="select__container">
+        <select name="experience" id="tajreba">
+          <option value="0">tajribam yo'q</option>
+          <option value="1">1 yildan kam</option>
+          <option value="2">1 yildan ko'p</option>
+        </select>
+        <br />
+        <br />
+        <button type="submit">register</button>
+      </div>
+    </form>
+  </body>
+</html>

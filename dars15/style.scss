@@ -1,0 +1,92 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+
+
+ .container {
+     display: flex;
+     list-style: none;
+     justify-content: space-between;
+     height: 5rem;
+     align-items: center;
+
+
+     ul {
+         display: flex;
+         list-style: none;
+         gap: 5rem;
+     }
+
+     button {
+         border-radius: 10px;
+         background-color: #01996D;
+     }
+ }
+
+
+   .container ul li:hover{
+    color: #990101;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.container button:hover{
+    background-color: #017a58;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.header button:hover{
+    background-color: #017a58;
+    color: white;
+    // transform: scale(1.05);
+    transition: 0.3s;
+}
+
+ .header{
+
+     background: url("radu-florin-CwTBt6jyagQ-unsplash\ 1.jpg");
+     background-size: cover;
+     background-position: center;
+     width: 100%;
+     height: 100vh;
+
+     p {
+         font-size: 5rem;
+         color: #01996D;
+         display: flex;
+         margin-left: 50px;
+         transform: translateY(150px);
+     }
+
+     span{
+            font-size: 20px;
+         color:black;
+         display: flex;
+         margin-left: 50px;
+         transform: translateY(150px);
+     }
+
+     button{
+           font-size: 20px;
+         color:black;
+         display: flex;
+         margin-left: 50px;
+         transform: translateY(150px);
+         border-radius: 5px;
+         background-color: #01996D;
+     }
+ }
+
+ .span{
+    
+        margin-left: 150px;
+    
+ }
+
+
+
+

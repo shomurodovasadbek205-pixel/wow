@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+    background: linear-gradient(100deg ,red ,blue);
+}
+
+
+
+.bg:hover {
+  transition: all 2s ease;
+  padding: 30px 30px;
+  width: 600px;
+  height: 500px;
+  text-align: center;
+  font-weight: bold;
+  background-size: cover;
+  background: linear-gradient(100deg ,red ,blue);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+li:nth-child(odd) {
+  background: blue;
+  list-style: none;
+}
+h1 {
+  text-align: center;
+  font-weight: bold;
+  list-style: none;
+}
+
+#tajreba{
+  width: 35vh;
+  padding: 10px;
+}
+input:focus{
+  transition: all 2s ease-in-out;
+  padding: 10px 10px;
+  margin-top: 5px;
+}
+
+
